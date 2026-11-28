@@ -96,11 +96,11 @@ window.ATELIE = {
     {
       id: "bombom-morango-travessa",
       categoria: "morango",
-      nome: "Bombom de morango na travessa",
+      nome: "Bombom de morango na travessa (1 kg)",
       frase: "Para dividir com a família",
       fotos: ["img/cardapio/travessa-1.jpg", "img/cardapio/travessa-2.jpg"],
       preco: 90.0,
-      unidade: "travessa"
+      unidade: "travessa de 1 kg"
     },
     {
       id: "coxinha-doce",
