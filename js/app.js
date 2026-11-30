@@ -190,7 +190,7 @@
   function montarAvisos() {
     var cidade = A.cidade ? " de " + A.cidade : " da cidade";
     document.getElementById("avisos").innerHTML = A.avisos.map(function (a) {
-      return '<div class="aviso"><dt>' + esc(a.titulo) + "</dt><dd>" + esc(a.texto.replace("{cidade}", cidade)) + "</dd></div>";
+      return '<div class="aviso"><dt>' + esc(a.titulo) + "</dt><dd>" + esc(a.texto.replace("{cidade}", cidade)) + (a.nota ? '<span class="aviso-nota">' + esc(a.nota) + "</span>" : "") + "</dd></div>";
     }).join("");
   }
 
