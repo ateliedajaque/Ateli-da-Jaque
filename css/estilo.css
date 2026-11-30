@@ -60,13 +60,15 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 }
 .topo-in {
   max-width: var(--largura); margin: 0 auto;
-  padding-block: .7rem;
+  padding-block: .35rem;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
 }
 .marca { text-decoration: none; display: flex; flex-direction: column; line-height: 1.1; }
 .marca-nome { font-family: var(--f-marca); font-weight: 600; font-size: 1.25rem; color: var(--ouro-claro); letter-spacing: .08em; text-transform: uppercase; }
+.marca-logo { display: block; height: 68px; width: auto; mix-blend-mode: lighten; }
+@media (max-width: 560px) { .marca-logo { height: 58px; } }
 .marca-sub { font-family: var(--f-frase); font-style: italic; font-size: .95rem; color: var(--creme-2); }
 .menu { display: flex; gap: 1.2rem; flex-wrap: wrap; }
 .menu a { color: var(--creme); text-decoration: none; font-size: .9rem; letter-spacing: .04em; }
