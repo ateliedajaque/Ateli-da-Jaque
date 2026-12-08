@@ -17,12 +17,35 @@ window.ATELIE = {
   taxaEntrega: 8.0,
 
   categorias: [
+    { id: "natal", nome: "Natal" },
     { id: "docinhos", nome: "Docinhos" },
     { id: "cupcakes", nome: "Cupcakes" },
     { id: "morango", nome: "Com morango" }
   ],
 
   produtos: [
+    {
+      id: "amanteigadinho-saquinho",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Amanteigadinhos de Natal no saquinho",
+      frase: "Biscoitinhos que derretem na boca, com carinha de Natal",
+      fotos: ["img/cardapio/amanteigadinhos-saquinho.jpg"],
+      preco: 4.0,
+      unidade: "saquinho",
+      info: "Saquinho com laço de fita vermelha. Formatos de boneco de gengibre, árvore, Papai Noel, bengala, presente e estrela. Ótimo para lembrancinha e amigo secreto."
+    },
+    {
+      id: "amanteigadinho-caixinha",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Amanteigadinhos de Natal na caixinha",
+      frase: "Um presentinho pronto para entregar",
+      fotos: ["img/cardapio/amanteigadinhos-caixinha.jpg"],
+      preco: 6.0,
+      unidade: "caixinha",
+      info: "Saquinho de amanteigadinhos dentro da caixinha Boas Festas, com laço. Perfeito para presentear clientes, professores e a família."
+    },
     {
       id: "docinho-tradicional",
       categoria: "docinhos",

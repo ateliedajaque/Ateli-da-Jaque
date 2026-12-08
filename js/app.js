@@ -40,6 +40,7 @@
       fotos.map(function (f, i) {
         return '<img src="' + f + '" alt="' + esc(p.nome) + (fotos.length > 1 ? " (foto " + (i + 1) + ")" : "") + '" loading="lazy">';
       }).join("") + "</div>";
+    if (p.selo) h += '<span class="selo">' + esc(p.selo) + "</span>";
     if (fotos.length > 1) {
       h += '<button type="button" class="seta seta-ant" aria-label="Foto anterior">‹</button>' +
         '<button type="button" class="seta seta-prox" aria-label="Próxima foto">›</button>' +
@@ -107,7 +108,7 @@
     });
 
     // links dos destaques mostram todos os produtos
-    document.querySelectorAll('.destaque').forEach(function (a) {
+    document.querySelectorAll('.destaque, .natal-item').forEach(function (a) {
       a.addEventListener("click", function () { filtros.querySelector('[data-cat="todos"]').click(); });
     });
   }
@@ -201,7 +202,22 @@
     });
   }
 
+  /* ---------- especial de Natal: adiciona direto ao pedido ---------- */
+  function montarNatal() {
+    document.querySelectorAll("[data-add]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var id = b.dataset.add;
+        pedido[id] = (pedido[id] || 0) + 1;
+        atualizar();
+        b.textContent = "Adicionado! (" + pedido[id] + ")";
+        clearTimeout(b._t);
+        b._t = setTimeout(function () { b.textContent = "+ Adicionar ao pedido"; }, 1600);
+      });
+    });
+  }
+
   montarCardapio();
+  montarNatal();
   montarSacola();
   montarAvisos();
   montarLinksZap();
