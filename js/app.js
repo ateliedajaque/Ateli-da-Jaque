@@ -54,7 +54,7 @@
     p.vars.forEach(function (v) {
       var sub = "por " + (p.unidade || "unidade");
       if (p.destaqueCento) sub = "cento: " + brl(p.destaqueCento);
-      if (v.faixa) sub = "a partir de " + v.faixa.apartir + ": " + brl(v.faixa.preco);
+      if (v.faixa && !p.destaqueCento) sub = "a partir de " + v.faixa.apartir + ": " + brl(v.faixa.preco);
       h += '<div class="produto-rodape"><div class="preco">' +
         (v.nome ? '<span class="variante">' + esc(v.nome) + "</span>" : "") +
         brl(v.preco) + "<small>" + esc(sub) + "</small></div>" + stepper(v) + "</div>";

@@ -20,7 +20,8 @@ window.ATELIE = {
     { id: "natal", nome: "Natal" },
     { id: "docinhos", nome: "Docinhos" },
     { id: "cupcakes", nome: "Cupcakes" },
-    { id: "morango", nome: "Com morango" }
+    { id: "morango", nome: "Com morango" },
+    { id: "brownies", nome: "Brownies" }
   ],
 
   produtos: [
@@ -137,13 +138,38 @@ window.ATELIE = {
     },
     {
       id: "brownie",
-      categoria: "individuais",
+      categoria: "brownies",
       nome: "Brownie",
       frase: "Casquinha crocante por fora e que derrete na boca",
       fotos: ["img/cardapio/brownie.jpg"],
       preco: 10.0,
       unidade: "unidade",
       info: "Chocolate cremoso com cobertura de chantininho."
+    },
+    {
+      id: "brownie-ninho",
+      categoria: "brownies",
+      selo: "Novidade",
+      nome: "Brownie de Leite Ninho",
+      frase: "Uma delícia irresistível para adoçar seu dia",
+      fotos: ["img/cardapio/brownie-ninho.jpg"],
+      preco: 12.0,
+      unidade: "unidade",
+      info: "Massa de Leite Ninho com cobertura de chocolate e chantininho por cima."
+    },
+    {
+      id: "mini-brownie",
+      categoria: "brownies",
+      selo: "Novidade",
+      nome: "Mini Brownie",
+      frase: "Vendas individuais e também o cento para sua festa",
+      fotos: ["img/cardapio/mini-brownie.jpg"],
+      preco: 1.5,
+      unidade: "unidade",
+      faixa: { apartir: 100, preco: 1.2 },
+      destaqueCento: 120.0,
+      sabores: ["Chocolate", "Leite Ninho"],
+      info: "Servidos na forminha. O cento sai por R$ 120,00 com entrega grátis."
     }
   ],
 
