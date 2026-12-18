@@ -48,6 +48,39 @@ window.ATELIE = {
       info: "Saquinho de amanteigadinhos dentro da caixinha Boas Festas, com laço. Perfeito para presentear clientes, professores e a família."
     },
     {
+      id: "natal-caixinha-1",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Caixinha de Natal com 1 docinho",
+      frase: "Uma lembrancinha doce para cada pessoa",
+      fotos: ["img/cardapio/natal-caixinha-1-docinho.jpg"],
+      preco: 2.0,
+      unidade: "caixinha",
+      info: "Caixinha Feliz Natal com alça e janelinha, com 1 docinho decorado de Natal dentro."
+    },
+    {
+      id: "natal-caixinha-2",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Caixinha de Natal com 2 docinhos",
+      frase: "Presentinho para amigo secreto, professores e clientes",
+      fotos: ["img/cardapio/natal-caixinha-2-docinhos.jpg"],
+      preco: 4.0,
+      unidade: "caixinha",
+      info: "Caixinha transparente Feliz Natal com 2 docinhos decorados de Natal."
+    },
+    {
+      id: "natal-caixa-6",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Caixa de Natal com 6 docinhos",
+      frase: "Docinhos com carinha de Natal para presentear",
+      fotos: ["img/cardapio/natal-caixa-6-docinhos.jpg"],
+      preco: 12.0,
+      unidade: "caixa",
+      info: "Caixa Feliz Natal com 6 docinhos decorados: brigadeiros e docinhos de Leite Ninho com floquinho de neve, boneco de neve, Papai Noel, luvinha, biscoito de gengibre e bengalinha."
+    },
+    {
       id: "brownie-natal",
       categoria: "natal",
       selo: "Natal",
