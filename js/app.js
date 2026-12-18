@@ -11,11 +11,22 @@
   var variantes = {};
   A.produtos.forEach(function (p) {
     p.passo = 1;
-    p.vars = p.variantes || [{ id: p.id, nome: "", preco: p.preco, faixa: p.faixa }];
+    if (!p.variantes && p.sabores) {
+      // um contador para cada sabor; o preço do cento conta todos os sabores juntos
+      p.porSabor = true;
+      p.vars = p.sabores.map(function (s, i) { return { id: p.id + "--" + i, nome: s, preco: p.preco, faixa: p.faixa }; });
+    } else {
+      p.vars = p.variantes || [{ id: p.id, nome: "", preco: p.preco, faixa: p.faixa }];
+    }
     p.vars.forEach(function (v) { v.produto = p; variantes[v.id] = v; });
   });
 
+  function qtdProduto(p) {
+    return p.vars.reduce(function (s, v) { return s + (pedido[v.id] || 0); }, 0);
+  }
+
   function precoUnit(v, qtd) {
+    if (v.produto.porSabor) qtd = qtdProduto(v.produto);
     return v.faixa && qtd >= v.faixa.apartir ? v.faixa.preco : v.preco;
   }
 
@@ -49,7 +60,13 @@
     h += "</div><div class=\"produto-corpo\"><h3>" + esc(p.nome) + "</h3>";
     if (p.frase) h += '<p class="produto-frase">' + esc(p.frase) + "</p>";
     if (p.info) h += '<p class="produto-info">' + esc(p.info) + "</p>";
-    if (p.sabores) h += '<ul class="sabores" aria-label="Sabores">' + p.sabores.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>";
+    if (p.porSabor) {
+      var subS = p.destaqueCento ? "cento: " + brl(p.destaqueCento) : (p.faixa ? "a partir de " + p.faixa.apartir + ": " + brl(p.faixa.preco) : "por " + (p.unidade || "unidade"));
+      h += '<div class="produto-rodape"><div class="preco">' + brl(p.preco) + "<small>" + esc(subS) + "</small></div></div>";
+      h += '<p class="sabores-titulo">Escolha os sabores e a quantidade de cada um:</p><div class="sabores-lista">' +
+        p.vars.map(function (v) { return '<div class="sabor-linha"><span>' + esc(v.nome) + "</span>" + stepper(v) + "</div>"; }).join("") + "</div>";
+      return h + "</div></article>";
+    }
 
     p.vars.forEach(function (v) {
       var sub = "por " + (p.unidade || "unidade");
@@ -117,7 +134,7 @@
   function itensPedido() {
     return Object.keys(pedido).map(function (id) {
       var v = variantes[id], q = pedido[id], u = precoUnit(v, q);
-      return { v: v, q: q, u: u, total: u * q, nome: v.produto.nome + (v.nome ? " (" + v.nome.toLowerCase() + ")" : "") };
+      return { v: v, q: q, u: u, total: u * q, nome: v.produto.nome + (v.nome ? " (" + (v.produto.porSabor ? v.nome : v.nome.toLowerCase()) + ")" : "") };
     });
   }
 

@@ -409,3 +409,11 @@ body { background-image:
 .secao-cab h2::after { width: 90px; height: 2px; background: linear-gradient(90deg, var(--pinheiro-claro), var(--ouro), var(--natal)); }
 .rodape { border-top: 3px solid var(--natal); }
 .rodape-natal { font-family: var(--f-script); text-transform: none; letter-spacing: 0; font-size: 1.9rem; color: #ffd36b; }
+
+/* escolha de sabor no pedido */
+.sabores-titulo { margin: .7rem 0 .3rem; font-size: .85rem; color: var(--ouro); font-weight: 700; }
+.sabores-lista { display: flex; flex-direction: column; }
+.sabor-linha { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .35rem 0; border-top: 1px solid rgba(217,169,78,.15); }
+.sabor-linha > span { font-size: .92rem; color: var(--creme); }
+.sabor-linha .qtd button { width: 34px; height: 34px; }
+.sabor-linha .qtd input { width: 46px; height: 34px; }
