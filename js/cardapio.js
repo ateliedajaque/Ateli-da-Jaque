@@ -87,7 +87,7 @@ window.ATELIE = {
       categoria: "docinhos",
       selo: "Novidade",
       nome: "Coquetelitas",
-      frase: "Casquinha de chocolate com creme branco no centro",
+      frase: "Chocolate com recheio de prestígio",
       fotos: ["img/cardapio/coquetelitas.jpg"],
       preco: 2.0,
       unidade: "unidade",
