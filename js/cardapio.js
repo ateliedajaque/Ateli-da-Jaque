@@ -48,6 +48,17 @@ window.ATELIE = {
       info: "Saquinho de amanteigadinhos dentro da caixinha Boas Festas, com laço. Perfeito para presentear clientes, professores e a família."
     },
     {
+      id: "brownie-natal",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Brownie de Natal",
+      frase: "Brownie na caixinha de Natal, pronto para presentear",
+      fotos: ["img/cardapio/brownie-natal.jpg"],
+      preco: 8.0,
+      unidade: "caixinha",
+      info: "Brownie na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, professores, amigos e a família."
+    },
+    {
       id: "docinho-tradicional",
       categoria: "docinhos",
       nome: "Docinhos tradicionais",
