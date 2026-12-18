@@ -83,6 +83,30 @@ window.ATELIE = {
       info: "Ótimas para festas, eventos ou para presentear."
     },
     {
+      id: "coquetelita",
+      categoria: "docinhos",
+      selo: "Novidade",
+      nome: "Coquetelitas",
+      frase: "Casquinha de chocolate com creme branco no centro",
+      fotos: ["img/cardapio/coquetelitas.jpg"],
+      preco: 2.0,
+      unidade: "unidade",
+      destaqueCento: 200.0,
+      info: "Servidas na forminha. Ótimas para festas e para a mesa de doces."
+    },
+    {
+      id: "maracujita",
+      categoria: "docinhos",
+      selo: "Novidade",
+      nome: "Maracujitas",
+      frase: "Docinho de maracujá com recheio da fruta",
+      fotos: ["img/cardapio/maracujitas.jpg"],
+      preco: 2.0,
+      unidade: "unidade",
+      destaqueCento: 200.0,
+      info: "Servidas na forminha. Ótimas para festas e para a mesa de doces."
+    },
+    {
       id: "cupcakes-grandes",
       categoria: "cupcakes",
       nome: "Cupcakes grandes",
