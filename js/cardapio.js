@@ -51,12 +51,34 @@ window.ATELIE = {
       id: "brownie-natal",
       categoria: "natal",
       selo: "Natal",
-      nome: "Brownie de Natal",
+      nome: "Brownie de Natal de chocolate",
       frase: "Brownie de chocolate na caixinha de Natal, pronto para presentear",
       fotos: ["img/cardapio/brownie-natal.jpg"],
-      preco: 8.5,
+      preco: 8.0,
       unidade: "caixinha",
       info: "Brownie de chocolate na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, professores, amigos e a família."
+    },
+    {
+      id: "brownie-natal-ninho",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Brownie de Natal de Leite Ninho",
+      frase: "Brownie de Leite Ninho na caixinha de Natal, pronto para presentear",
+      fotos: ["img/cardapio/brownie-natal.jpg"],
+      preco: 10.0,
+      unidade: "caixinha",
+      info: "Brownie de Leite Ninho na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, professores, amigos e a família."
+    },
+    {
+      id: "natal-bombom-morango",
+      categoria: "natal",
+      selo: "Natal",
+      nome: "Bombom de morango na caixa de Natal",
+      frase: "O nosso bombom de morango aberto, pronto para a ceia",
+      fotos: ["img/cardapio/natal-bombom-morango.jpg"],
+      preco: 90.0,
+      unidade: "kg",
+      info: "Bombom de morango aberto na travessa, entregue na caixa Feliz Natal com alça. Preço por quilo."
     },
     {
       id: "docinho-tradicional",
