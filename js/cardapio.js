@@ -111,7 +111,7 @@ window.ATELIE = {
       fotos: ["img/cardapio/natal-bombom-morango.jpg"],
       preco: 90.0,
       unidade: "kg",
-      info: "Bombom de morango aberto na travessa, entregue na caixa Feliz Natal com alça. Preço por quilo."
+      info: "Bombom de morango aberto na travessa, entregue na caixa Feliz Natal com alça. Vendido por kg. Serve até 10 pessoas."
     },
     {
       id: "docinho-tradicional",
