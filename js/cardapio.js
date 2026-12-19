@@ -97,7 +97,7 @@ window.ATELIE = {
       selo: "Natal",
       nome: "Brownie de Natal de Leite Ninho",
       frase: "Brownie de Leite Ninho na caixinha de Natal, pronto para presentear",
-      fotos: ["img/cardapio/brownie-natal.jpg"],
+      fotos: ["img/cardapio/brownie-natal-ninho.jpg"],
       preco: 10.0,
       unidade: "caixinha",
       info: "Brownie de Leite Ninho na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, professores, amigos e a família."
