@@ -45,7 +45,7 @@ window.ATELIE = {
       fotos: ["img/cardapio/amanteigadinhos-caixinha.jpg"],
       preco: 6.0,
       unidade: "caixinha",
-      info: "Saquinho de amanteigadinhos dentro da caixinha Boas Festas, com laço. Perfeito para presentear clientes, professores e a família."
+      info: "Saquinho de amanteigadinhos dentro da caixinha Boas Festas, com laço. Perfeito para presentear clientes, amigos e a família."
     },
     {
       id: "natal-caixinha-1",
@@ -63,7 +63,7 @@ window.ATELIE = {
       categoria: "natal",
       selo: "Natal",
       nome: "Caixinha de Natal com 2 docinhos",
-      frase: "Presentinho para amigo secreto, professores e clientes",
+      frase: "Presentinho para amigo secreto, família e clientes",
       fotos: ["img/cardapio/natal-caixinha-2-docinhos.jpg"],
       preco: 4.0,
       unidade: "caixinha",
@@ -89,7 +89,7 @@ window.ATELIE = {
       fotos: ["img/cardapio/brownie-natal.jpg"],
       preco: 8.0,
       unidade: "caixinha",
-      info: "Brownie de chocolate na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, professores, amigos e a família."
+      info: "Brownie de chocolate na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, amigos e a família."
     },
     {
       id: "brownie-natal-ninho",
@@ -100,7 +100,7 @@ window.ATELIE = {
       fotos: ["img/cardapio/brownie-natal-ninho.jpg"],
       preco: 10.0,
       unidade: "caixinha",
-      info: "Brownie de Leite Ninho na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, professores, amigos e a família."
+      info: "Brownie de Leite Ninho na caixinha transparente com alça e etiqueta Feliz Natal. Perfeito para presentear clientes, amigos e a família."
     },
     {
       id: "natal-bombom-morango",
